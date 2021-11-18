@@ -2,9 +2,7 @@
 
 ## **Work done**
 
-
 ## **Recap**
-7FpZEWNUNpXas0OgmcRYb_OkHDY-0QwYGqBg/edit?usp=sharing
 
 # Dag 2 26 oktober 
 
@@ -32,9 +30,7 @@
 
 ## **Work done**
 
-
 ## **Recap**
-
 
 # Dag 8 3 november
 
