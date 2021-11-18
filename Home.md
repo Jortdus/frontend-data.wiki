@@ -1,44 +1,55 @@
-# Dag 1 25 oktober
+# Dag 1 8 november
 
 ## **Work done**
 
 ## **Recap**
 
-# Dag 2 26 oktober 
+# Dag 2 9 november 
 
 ## **Work done**
 
 ## **Recap**
 
-# Dag 3 27 oktober 
+# Dag 3 10 november 
 
 ## **Work done**
 
 ## **Recap**
 
-# Dag 4 28 oktober
+# Dag 4 11 november
 
 ## **Work done**
 
-# Dag 5 29 oktober 
+# Dag 5 12 november 
+
+## **Work done**
+
+## **Recap**
+# Dag 6 15 november
 
 ## **Work done**
 
 ## **Recap**
 
-# Dag 7 2 november
+# Dag 7 16 november
 
 ## **Work done**
 
 ## **Recap**
 
-# Dag 8 3 november
+# Dag 8 17 november
 
 ## **Work done**
 
 ## **Recap**
 
-# Dag 9 4 november 
+# Dag 9 18 november 
+
+## **Work done**
+
+## **Recap**
+
+# Dag 10 19 november 
 
 ## **Work done**
 
