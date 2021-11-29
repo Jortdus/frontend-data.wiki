@@ -13,18 +13,9 @@ Na deze keuze moest ik bepalen welke vorm van input ik ging gebruiken. Je kan ee
 met oninput kan je elke keer bij een verandering van de input een functie uitvoeren. dit ziet erg zo uit:
 
 ```js 
-// handles changes from range input and executes code whenever an input is detected. 
 rangeInput.oninput = e => {
-    // defines value of input to variable
     range = rangeInput.value
-
-    // This code helps in reducing unnecessary requests to an API or dataset. 
-    if (timerHook) {
-        clearTimeout(timerHook);
-    }
-    // whenever a input is detected, before executing the updateDatat function,
-    // it will timeout for 1 second so when sliding the range bar it won't execute the function multiple times.
-    timerHook = setTimeout(() => updateData(range), 1000);
+    updateData(range)
 }
 ```
 
@@ -85,6 +76,24 @@ function redraw(compiledData) {
 ```
 
 
+Na feedback van vorige week over de wiki van mijn code, waar Robert mij had aangeraden mijn uitleg van code wat ik normaal zou doen bij een overhoring op papier te zetten met code voorbeelden. Deze is dan nu ook te vinden in mijn readme.md 
+
+Uiteindelijk na het klaar hebben van mijn code heb ik nog een laatste stukje toegevoegd, dit zorgt ervoor dat er een seconde word gewacht bij de verandering van de input value, zodat er pas na een seconde bij verandering de chart opnieuw word gemaakt. 
+
+```js
+rangeInput.oninput = e => {
+    // defines value of input to variable
+    range = rangeInput.value
+
+    // This code helps in reducing unnecessary requests to an API or dataset. 
+    if (timerHook) {
+        clearTimeout(timerHook);
+    }
+    // whenever a input is detected, before executing the updateDatat function,
+    // it will timeout for 1 second so when sliding the range bar it won't execute the function multiple times.
+    timerHook = setTimeout(() => updateData(range), 1000);
+}
+```
 
 
 
